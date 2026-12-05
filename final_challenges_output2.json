@@ -1,10 +1,10 @@
 {
   "final_name": [
     {
-      "text": "1 Egrets skinned",
-      "description": "Ride along the railway line west out of Saint Denis, go over the bridge to the ruined building next to the railway siding. You will often find egrets at the water's edge around there.",
+      "text": "5 American Ginseng picked",
+      "description": "From Van Horn Mansion, follow the road southwest to the junction, there's a plant straight ahead.\nKeep going across the railway line, there's 4 plants close by.",
       "all_descriptions": [
-        "Ride along the railway line west out of Saint Denis, go over the bridge to the ruined building next to the railway siding. You will often find egrets at the water's edge around there."
+        "From Van Horn Mansion, follow the road southwest to the junction, there's a plant straight ahead.\nKeep going across the railway line, there's 4 plants close by."
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -12,7 +12,30 @@
       "difficulty": null
     },
     {
-      "text": "Finish Showdown in Shootout Series",
+      "text": "2 Bison skinned",
+      "description": "West of Heartland Overflow, west and northwest of the 'A' in New Hanover.\nThe other good spot is on the Great Plains, southwest of Blackwater. They tend to spawn during the day but not exclusively.",
+      "all_descriptions": [
+        "West of Heartland Overflow, west and northwest of the 'A' in New Hanover.\nThe other good spot is on the Great Plains, southwest of Blackwater. They tend to spawn during the day but not exclusively."
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null
+    },
+    {
+      "text": "Defended a campsite",
+      "description": "Stand by the door of the New Austin moonshine shack, and spawn a wilderness camp, which should put you on top of the cliffs. There's then usually a campsite to defend near the 'N' of 'AUSTIN' on the map. [#1]",
+      "all_descriptions": [
+        "Stand by the door of the New Austin moonshine shack, and spawn a wilderness camp, which should put you on top of the cliffs. There's then usually a campsite to defend near the 'N' of 'AUSTIN' on the map. [#1]",
+        "At the north end of Gaptooth Ridge mine, just by the first letter 'T'  in 'Gaptooth', there is often a traveller campsite to defend. Solo lobbies are best of course. [#2]"
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null
+    },
+    {
+      "text": "15840 Distance traveled",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -21,10 +44,10 @@
       "difficulty": null
     },
     {
-      "text": "10 Fish caught",
-      "description": "Around the small island in the San Luis River just south of Scratching Post is a great place to fish.",
+      "text": "Multiple Player kills in 5 sec. in Free Roam Events",
+      "description": "Fools Gold, Railroad Baron, Cold Dead Hands, and King Of The Castle are good choices for this.\nMaybe a well aimed dynamite arrow at the Railroad Baron spawn area is the best way to get them in a single shot.",
       "all_descriptions": [
-        "Around the small island in the San Luis River just south of Scratching Post is a great place to fish."
+        "Fools Gold, Railroad Baron, Cold Dead Hands, and King Of The Castle are good choices for this.\nMaybe a well aimed dynamite arrow at the Railroad Baron spawn area is the best way to get them in a single shot."
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -32,10 +55,10 @@
       "difficulty": null
     },
     {
-      "text": "5 Herbs eaten",
-      "description": "Oregano, Wild Carrot, Parasol Mushrooms do count.\nFruits such as Golden currents maybe don't count, neither does Ginseng.\nSeems bugged, multiple items of the same type don't always register. 2 from the same patch often don't register more than one.",
+      "text": "5 Small animal carcasses broken down",
+      "description": "Easiest method here is to open your satchel, select the materials tab and then break down fish.",
       "all_descriptions": [
-        "Oregano, Wild Carrot, Parasol Mushrooms do count.\nFruits such as Golden currents maybe don't count, neither does Ginseng.\nSeems bugged, multiple items of the same type don't always register. 2 from the same patch often don't register more than one."
+        "Easiest method here is to open your satchel, select the materials tab and then break down fish."
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -43,29 +66,7 @@
       "difficulty": null
     },
     {
-      "text": "3 Player kills with a Revolver in Showdowns",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null
-    },
-    {
-      "text": "3 Player kills with thrown weapons in Free Roam Events",
-      "description": "Cold Dead Hands, King Of The Castle, Fools Gold or Railroad Baron are the best events to try this in.\nThrowing knives or tomahawks, together with Dead Eye headshots are a good idea, though dynamite should also work but it's harder to kill with. [#2]",
-      "all_descriptions": [
-        "Disable opponents with a bolas, then you can take you time with a thrown weapon to kill [#1]",
-        "Cold Dead Hands, King Of The Castle, Fools Gold or Railroad Baron are the best events to try this in.\nThrowing knives or tomahawks, together with Dead Eye headshots are a good idea, though dynamite should also work but it's harder to kill with. [#2]",
-        "Use a bolas to make them an easy target first. Cold Dead Hands, King Of the Castle, and Fools Good are good ones. [#3]"
-      ],
-      "desc_index": 1,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null
-    },
-    {
-      "text": "Visited a shop in Saint Denis",
+      "text": "5 Tobacco smoked or chewed",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -85,7 +86,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "Bounty hunt completed with 3 min or more left",
+      "text": "1 Bounty completed with at least one other Posse Member",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -94,7 +95,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "1 Bounty targets hogtied with a Reinforced Lasso",
+      "text": "1 More than one bounty target brought in at once",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -103,11 +104,18 @@
       "difficulty": "easy"
     },
     {
-      "text": "2 Bounties brought in from West Elizabeth posters",
-      "description": "Strawberry, Blackwater, Wallace Station, & Riggs Station",
-      "all_descriptions": [
-        "Strawberry, Blackwater, Wallace Station, & Riggs Station"
-      ],
+      "text": "1 Bounty completed with at least one other Posse Member",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "med"
+    },
+    {
+      "text": "Bounty hunt completed with 4 min or more left",
+      "description": null,
+      "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
@@ -125,21 +133,14 @@
       "difficulty": "med"
     },
     {
-      "text": "2 More than one bounty target brought in at once",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "med"
-    },
-    {
-      "text": "2 Bounties brought in from Lemoyne posters",
-      "description": "Rhodes and Saint Denis",
+      "text": "Bounty completed without killing an enemy or bounty target",
+      "description": "Etta Doyle bounty can work but isn't reliable [#2]",
       "all_descriptions": [
-        "Rhodes and Saint Denis"
+        "Risky, usually bugged and won't register [#1]",
+        "Etta Doyle bounty can work but isn't reliable [#2]",
+        "Bard's Crossing train track bounty might work [#3]"
       ],
-      "desc_index": 0,
+      "desc_index": 1,
       "desc_loop": "yes",
       "category": "bounty_hunter",
       "difficulty": "hard"
@@ -154,23 +155,19 @@
       "difficulty": "hard"
     },
     {
-      "text": "3 Bounty targets lassoed from horseback",
-      "description": "Lasso, release, lasso, release, lasso the same target [#3]",
-      "all_descriptions": [
-        "Lasso the same target three times [#1]",
-        "You can lasso the same target over and over [#2]",
-        "Lasso, release, lasso, release, lasso the same target [#3]"
-      ],
-      "desc_index": 2,
+      "text": "3 More than one bounty target brought in at once",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
       "difficulty": "hard"
     },
     {
-      "text": "2 Perfect carcasses donated to Cripps",
-      "description": "Perfect pelts don't count. Try Emerald Ranch sheep.",
+      "text": "2 Large animal carcasses donated to Cripps",
+      "description": "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf",
       "all_descriptions": [
-        "Perfect pelts don't count. Try Emerald Ranch sheep."
+        "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf"
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -178,7 +175,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "1 Resupply completed with 3 mins left",
+      "text": "$50.00 Money made from trading",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -187,12 +184,9 @@
       "difficulty": "easy"
     },
     {
-      "text": "1 Resupply missions completed",
-      "description": "Buggy, often won't register in public lobbies [#1]",
-      "all_descriptions": [
-        "Buggy, often won't register in public lobbies [#1]",
-        "Best to be in a solo lobby so it registers [#2]"
-      ],
+      "text": "3 Small animal carcasses donated to Cripps",
+      "description": null,
+      "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
@@ -208,10 +202,10 @@
       "difficulty": "med"
     },
     {
-      "text": "5 Medium animal carcasses donated to Cripps",
-      "description": "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans",
+      "text": "4 Perfect carcasses donated to Cripps",
+      "description": "Perfect pelts don't count. Try Emerald Ranch sheep.",
       "all_descriptions": [
-        "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans"
+        "Perfect pelts don't count. Try Emerald Ranch sheep."
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -219,22 +213,13 @@
       "difficulty": "med"
     },
     {
-      "text": "6 Small animal carcasses donated to Cripps",
+      "text": "1 Resupply completed with 4 mins left",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
       "difficulty": "med"
-    },
-    {
-      "text": "1 Cripps Special Camp Stew recipes completed",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "trader",
-      "difficulty": "hard"
     },
     {
       "text": "3 Donated deadly predator carcass or skin",
@@ -246,18 +231,25 @@
       "difficulty": "hard"
     },
     {
-      "text": "6 Large animal carcasses donated to Cripps",
-      "description": "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf",
-      "all_descriptions": [
-        "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf"
-      ],
+      "text": "2 Goods sold to distant buyer",
+      "description": null,
+      "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
       "difficulty": "hard"
     },
     {
-      "text": "1 Antique Alcohol Bottles found",
+      "text": "1 Resupply completed with 5 mins left",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "trader",
+      "difficulty": "hard"
+    },
+    {
+      "text": "1 Coins found",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -266,7 +258,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "1 Antique Alcohol drunk",
+      "text": "1 Collectibles found with a Shovel",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -284,7 +276,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "2 Antique Alcohol Bottles found",
+      "text": "1 Antique Alcohol drunk",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -293,21 +285,7 @@
       "difficulty": "med"
     },
     {
-      "text": "3 Bird Eggs found",
-      "description": "Carry 5 duck eggs, and you can then pick another 5 [#3]",
-      "all_descriptions": [
-        "Keep less than 5 duck eggs in your satchel, and you can then pick 5 of them at once [#1]",
-        "You can pick up to 5 duck eggs in one go [#2]",
-        "Carry 5 duck eggs, and you can then pick another 5 [#3]",
-        "Duck, goose or loon eggs can be collected in multiples [#4]"
-      ],
-      "desc_index": 2,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "med"
-    },
-    {
-      "text": "2 Collector Maps used",
+      "text": "2 Arrowheads found",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -316,7 +294,16 @@
       "difficulty": "med"
     },
     {
-      "text": "3 Coins found",
+      "text": "2 Coins found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "med"
+    },
+    {
+      "text": "3 American Wild Flowers found",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -325,7 +312,7 @@
       "difficulty": "hard"
     },
     {
-      "text": "3 Lost Jewelry found",
+      "text": "1 Antique Alcohol drunk",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -334,7 +321,7 @@
       "difficulty": "hard"
     },
     {
-      "text": "3 Tarot Cards found",
+      "text": "2 Collectibles found with a Metal Detector",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -352,7 +339,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "1 Moonshine served to other players at a bar",
+      "text": "Moonshine Bar - Changed d\u00e9cor",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -361,7 +348,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "Moonshine sold with 3 mins left",
+      "text": "Moonshine of any type sold to a buyer",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -370,7 +357,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "3218 Distance Moonshine Wagon traveled on mission",
+      "text": "Crafted Toxic Moonshine",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -379,7 +366,7 @@
       "difficulty": "med"
     },
     {
-      "text": "Drank own average or higher strength moonshine",
+      "text": "Moonshine Bar - Changed d\u00e9cor",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -388,7 +375,7 @@
       "difficulty": "med"
     },
     {
-      "text": "2 Moonshine Bootlegger Missions completed",
+      "text": "Played with a band for 1 min",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -397,16 +384,7 @@
       "difficulty": "med"
     },
     {
-      "text": "Drank own strong moonshine",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "moonshiner",
-      "difficulty": "hard"
-    },
-    {
-      "text": "2 Moonshine Bar - Danced for 2 mins",
+      "text": "Moonshine Bar - Changed d\u00e9cor",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -416,6 +394,15 @@
     },
     {
       "text": "3 Moonshine Bootlegger Missions completed",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "moonshiner",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Moonshine sold with 5 mins left",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -451,7 +438,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "1 Blending Tonics crafted or used",
+      "text": "1 Hardy Tonics used when too hot or cold",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -478,7 +465,7 @@
       "difficulty": "med"
     },
     {
-      "text": "7 Crafted or cooked at Wilderness Camp",
+      "text": "2 Blending Tonics crafted or used",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -487,7 +474,7 @@
       "difficulty": "hard"
     },
     {
-      "text": "Don't kill an animal for 24 game hours",
+      "text": "7 Crafted or cooked at Wilderness Camp",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
