@@ -1,11 +1,10 @@
 {
   "final_name": [
     {
-      "text": "2 American Bullfrogs collected",
-      "description": "Fast travel to Lagras, and ride past Harriet. Plenty near the junction for the bridge and around the large bend in the road.\nFurther east, you'll find some next to the railway line where the crocodiles gather as well. [#1]",
+      "text": "1 Bears killed",
+      "description": "Fast travel to Manzanita Post, then travel north to the triangular junction, then head north east. You'll likely see a Grizzly Bear ahead on your left at the road side.",
       "all_descriptions": [
-        "Fast travel to Lagras, and ride past Harriet. Plenty near the junction for the bridge and around the large bend in the road.\nFurther east, you'll find some next to the railway line where the crocodiles gather as well. [#1]",
-        "Head east from Lagras and then north to the spur of land above Copperhead Landing, there are often bullfrogs to catch. [#2]"
+        "Fast travel to Manzanita Post, then travel north to the triangular junction, then head north east. You'll likely see a Grizzly Bear ahead on your left at the road side."
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -13,10 +12,11 @@
       "difficulty": null
     },
     {
-      "text": "1 Animal teeth sold",
-      "description": "Alligators are pretty easy to kill and they produce teeth, so head to Lagras and follow the road north past Harriet to find some.",
+      "text": "5 Bluegill caught",
+      "description": "Try on the western edge of Saint Denis by the semaphore signal that's just before the railroad bridge. Cheese bait is effective. [#1]",
       "all_descriptions": [
-        "Alligators are pretty easy to kill and they produce teeth, so head to Lagras and follow the road north past Harriet to find some."
+        "Try on the western edge of Saint Denis by the semaphore signal that's just before the railroad bridge. Cheese bait is effective. [#1]",
+        "Travel to Rhodes, then north to Mattock Pond. It might look empty of fish, but it's exclusively Bluegills. Just start fishing with some cheese bait and they will appear. [#2]"
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -24,7 +24,51 @@
       "difficulty": null
     },
     {
-      "text": "Don't reach high Hostility within one game day",
+      "text": "3 Cooked Seasoned Succulent Fish",
+      "description": "You need trout or salmon for this, breaking them down from your satchel.\nTrout can be found in the San Luis River just south of Scratching Post, around the little island.\nSalmon can be found just below Cumberland Falls.",
+      "all_descriptions": [
+        "You need trout or salmon for this, breaking them down from your satchel.\nTrout can be found in the San Luis River just south of Scratching Post, around the little island.\nSalmon can be found just below Cumberland Falls."
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null
+    },
+    {
+      "text": "3 Cows skinned",
+      "description": "Emerald Ranch is the easiest place to find cows, fairly close to the fast travel post.",
+      "all_descriptions": [
+        "Emerald Ranch is the easiest place to find cows, fairly close to the fast travel post."
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null
+    },
+    {
+      "text": "3 Cups of coffee drunk",
+      "description": "Probably easiest at the moonshine shack, next to the bar.",
+      "all_descriptions": [
+        "Probably easiest at the moonshine shack, next to the bar."
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null
+    },
+    {
+      "text": "Helped someone in need",
+      "description": "At Colter in an empty lobby you'll often rescue a woman who needs to go to Adler Ranch.\nJust above the 'S' in Saint Denis is often the start of a rescue mission, as is just below the 'D' in Denis.\nOn the road out of Blackwater before Quakers Cove there's often a woman offering a rescue.",
+      "all_descriptions": [
+        "At Colter in an empty lobby you'll often rescue a woman who needs to go to Adler Ranch.\nJust above the 'S' in Saint Denis is often the start of a rescue mission, as is just below the 'D' in Denis.\nOn the road out of Blackwater before Quakers Cove there's often a woman offering a rescue."
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null
+    },
+    {
+      "text": "3 Player kills with a Revolver in Free Roam Events",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -33,55 +77,12 @@
       "difficulty": null
     },
     {
-      "text": "5 Evergreen Huckleberries picked",
-      "description": "Fast travel to Lagras and head towards Harriet. Just past her tent, on the left of the road are a couple of bushes, then follow the road past the junction and around the bend to find more plants either side of the road, between the 'M' and 'R' of 'MARSH' on the map.",
+      "text": "Bounty completed without killing an enemy or bounty target",
+      "description": "Risky, usually bugged and won't register [#1]",
       "all_descriptions": [
-        "Fast travel to Lagras and head towards Harriet. Just past her tent, on the left of the road are a couple of bushes, then follow the road past the junction and around the bend to find more plants either side of the road, between the 'M' and 'R' of 'MARSH' on the map."
-      ],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null
-    },
-    {
-      "text": "Masks worn",
-      "description": "Madam Nazar sells various masks if you don't one already.",
-      "all_descriptions": [
-        "Madam Nazar sells various masks if you don't one already."
-      ],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null
-    },
-    {
-      "text": "2 North American Raccoons skinned",
-      "description": "Hunt these when it gets dark. A good place to find them is on the little track up the hill out of Strawberry in the vicinity of the taxidermist's house. [#2]",
-      "all_descriptions": [
-        "Raccoons are mainly nocturnal, so hunt these after dark.\nAround Rhodes, mainly to the south or west is a decent area. The big island in Lake Flat Iron opposite Clemens Point usually has some. [#1]",
-        "Hunt these when it gets dark. A good place to find them is on the little track up the hill out of Strawberry in the vicinity of the taxidermist's house. [#2]"
-      ],
-      "desc_index": 1,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null
-    },
-    {
-      "text": "1 Telegram missions completed",
-      "description": "Go to Van Horn, then start the 'A Tough Businness' Telegram mission called 'Good and Dead'. Go immediately to the market and try the North and West entrances for the suspect, otherwise he's inside the market. Kill, loot and escape. Stealthy is best.",
-      "all_descriptions": [
-        "Go to Van Horn, then start the 'A Tough Businness' Telegram mission called 'Good and Dead'. Go immediately to the market and try the North and West entrances for the suspect, otherwise he's inside the market. Kill, loot and escape. Stealthy is best."
-      ],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null
-    },
-    {
-      "text": "1 Bounties brought in from New Hanover posters",
-      "description": "Valentine, Emerald Station, Van Horn and Annesburg",
-      "all_descriptions": [
-        "Valentine, Emerald Station, Van Horn and Annesburg"
+        "Risky, usually bugged and won't register [#1]",
+        "Etta Doyle bounty can work but isn't reliable [#2]",
+        "Bard's Crossing train track bounty might work [#3]"
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -89,53 +90,28 @@
       "difficulty": "easy"
     },
     {
-      "text": "Bounty hunt completed with 3 min or more left",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "easy"
-    },
-    {
-      "text": "1 Living bounty targets in a photograph",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "easy"
-    },
-    {
-      "text": "Bounty hunt completed with 4 min or more left",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "med"
-    },
-    {
-      "text": "2 Bounty targets lassoed from horseback",
-      "description": "You can lasso the same target over and over [#2]",
+      "text": "1 Bounty targets lassoed from horseback",
+      "description": "Lasso, release, lasso, release, lasso the same target [#3]",
       "all_descriptions": [
         "Lasso the same target three times [#1]",
         "You can lasso the same target over and over [#2]",
         "Lasso, release, lasso, release, lasso the same target [#3]"
       ],
-      "desc_index": 1,
+      "desc_index": 2,
       "desc_loop": "yes",
       "category": "bounty_hunter",
-      "difficulty": "med"
+      "difficulty": "easy"
     },
     {
-      "text": "1 Bounty targets tagged with Tracking Arrow",
-      "description": null,
-      "all_descriptions": [],
+      "text": "1 Eagle Eye used to track a bounty target",
+      "description": "Can shoot with tracking arrow and then track them",
+      "all_descriptions": [
+        "Can shoot with tracking arrow and then track them"
+      ],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
-      "difficulty": "med"
+      "difficulty": "easy"
     },
     {
       "text": "2 Bounties brought in from Lemoyne posters",
@@ -146,45 +122,61 @@
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
-      "difficulty": "hard"
+      "difficulty": "med"
     },
     {
       "text": "Bounty completed without killing an enemy or bounty target",
-      "description": "Bard's Crossing train track bounty might work [#3]",
+      "description": "Risky, usually bugged and won't register [#1]",
       "all_descriptions": [
         "Risky, usually bugged and won't register [#1]",
         "Etta Doyle bounty can work but isn't reliable [#2]",
         "Bard's Crossing train track bounty might work [#3]"
       ],
-      "desc_index": 2,
+      "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
-      "difficulty": "hard"
+      "difficulty": "med"
     },
     {
-      "text": "3 Bounty targets brought in",
+      "text": "2 Living bounty targets in a photograph",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
-      "difficulty": "hard"
+      "difficulty": "med"
     },
     {
-      "text": "5280 Distance Delivery Wagon traveled on mission",
-      "description": "Solo lobbies more reliable, check counter at start [#3]",
+      "text": "2 Bounties brought in from West Elizabeth posters",
+      "description": "Strawberry, Blackwater, Wallace Station, & Riggs Station",
       "all_descriptions": [
-        "Use a Change Appearance solo lobby so it registers [#1]",
-        "Check challenge total is updating as you set off [#2]",
-        "Solo lobbies more reliable, check counter at start [#3]"
+        "Strawberry, Blackwater, Wallace Station, & Riggs Station"
       ],
-      "desc_index": 2,
+      "desc_index": 0,
       "desc_loop": "yes",
-      "category": "trader",
-      "difficulty": "easy"
+      "category": "bounty_hunter",
+      "difficulty": "hard"
     },
     {
-      "text": "1 Goods sold to local buyer",
+      "text": "3 Bounty targets hogtied with a Reinforced Lasso",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "hard"
+    },
+    {
+      "text": "1 Hard ($$$) or Legendary Bounty mission completed",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "hard"
+    },
+    {
+      "text": "5 Carcasses donated within 10 minutes",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -193,7 +185,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "High Quality Camp Stew recipes completed",
+      "text": "5 Donations to Cripps",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -202,13 +194,55 @@
       "difficulty": "easy"
     },
     {
-      "text": "2 Donated deadly predator carcass or skin",
+      "text": "3 Medium animal carcasses donated to Cripps",
+      "description": "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans",
+      "all_descriptions": [
+        "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans"
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "trader",
+      "difficulty": "easy"
+    },
+    {
+      "text": "10 Carcasses donated within 10 minutes",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
       "difficulty": "med"
+    },
+    {
+      "text": "10559 Distance Delivery Wagon traveled on mission",
+      "description": "Use a Change Appearance solo lobby so it registers [#1]",
+      "all_descriptions": [
+        "Use a Change Appearance solo lobby so it registers [#1]",
+        "Check challenge total is updating as you set off [#2]",
+        "Solo lobbies more reliable, check counter at start [#3]"
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "trader",
+      "difficulty": "med"
+    },
+    {
+      "text": "6 Small animal carcasses donated to Cripps",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "trader",
+      "difficulty": "med"
+    },
+    {
+      "text": "20 Carcasses donated within 10 minutes",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "trader",
+      "difficulty": "hard"
     },
     {
       "text": "2 Goods sold to local buyer",
@@ -217,31 +251,13 @@
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
-      "difficulty": "med"
-    },
-    {
-      "text": "$100.00 Money made from trading",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "trader",
-      "difficulty": "med"
-    },
-    {
-      "text": "20 Donations to Cripps",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "trader",
       "difficulty": "hard"
     },
     {
-      "text": "6 Perfect carcasses donated to Cripps",
-      "description": "Perfect pelts don't count. Try Emerald Ranch sheep.",
+      "text": "6 Large animal carcasses donated to Cripps",
+      "description": "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf",
       "all_descriptions": [
-        "Perfect pelts don't count. Try Emerald Ranch sheep."
+        "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf"
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -249,87 +265,84 @@
       "difficulty": "hard"
     },
     {
-      "text": "2 Resupply missions completed",
-      "description": "Best to be in a solo lobby so it registers [#2]",
-      "all_descriptions": [
-        "Buggy, often won't register in public lobbies [#1]",
-        "Best to be in a solo lobby so it registers [#2]"
-      ],
-      "desc_index": 1,
+      "text": "1 Arrowheads found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
       "desc_loop": "yes",
-      "category": "trader",
+      "category": "collector",
+      "difficulty": "easy"
+    },
+    {
+      "text": "1 Collectibles found with a Shovel",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "easy"
+    },
+    {
+      "text": "1 Tarot Cards found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "easy"
+    },
+    {
+      "text": "2 American Wild Flowers found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "med"
+    },
+    {
+      "text": "2 Arrowheads found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "med"
+    },
+    {
+      "text": "1 Collectibles found with a Metal Detector",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "med"
+    },
+    {
+      "text": "1 Antique Alcohol drunk",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
       "difficulty": "hard"
-    },
-    {
-      "text": "1 American Wild Flowers found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "easy"
-    },
-    {
-      "text": "1 Antique Alcohol Bottles found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "easy"
-    },
-    {
-      "text": "1 Coins found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "easy"
-    },
-    {
-      "text": "2 Collectibles found with a Shovel",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "med"
-    },
-    {
-      "text": "2 Collectibles sold to Madam Nazar",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "med"
-    },
-    {
-      "text": "2 Collector Maps used",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "med"
     },
     {
       "text": "5 Bird Eggs found",
-      "description": "Duck, goose or loon eggs can be collected in multiples [#4]",
+      "description": "Keep less than 5 duck eggs in your satchel, and you can then pick 5 of them at once [#1]",
       "all_descriptions": [
         "Keep less than 5 duck eggs in your satchel, and you can then pick 5 of them at once [#1]",
         "You can pick up to 5 duck eggs in one go [#2]",
         "Carry 5 duck eggs, and you can then pick another 5 [#3]",
         "Duck, goose or loon eggs can be collected in multiples [#4]"
       ],
-      "desc_index": 3,
+      "desc_index": 0,
       "desc_loop": "yes",
       "category": "collector",
       "difficulty": "hard"
     },
     {
-      "text": "6 Collectibles collected",
+      "text": "3 Collectibles found with a Shovel",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -338,34 +351,25 @@
       "difficulty": "hard"
     },
     {
-      "text": "3 Fossils found",
+      "text": "Completed regular or better moonshine recipe",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "hard"
+      "category": "moonshiner",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Moonshine Bar - Changed d\u00e9cor",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "moonshiner",
+      "difficulty": "easy"
     },
     {
       "text": "1 Moonshine Bootlegger Missions completed",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "moonshiner",
-      "difficulty": "easy"
-    },
-    {
-      "text": "1 Moonshine Story Mission completed",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "moonshiner",
-      "difficulty": "easy"
-    },
-    {
-      "text": "Moonshine of any type sold to a buyer",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -383,7 +387,7 @@
       "difficulty": "med"
     },
     {
-      "text": "Moonshine Bar - Changed d\u00e9cor",
+      "text": "Moonshine Bar - Danced for 1 min",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -392,15 +396,22 @@
       "difficulty": "med"
     },
     {
-      "text": "1 Moonshine Bar - Drunken player interaction",
-      "description": "If solo, use Y then B button combo as entering shack",
-      "all_descriptions": [
-        "If solo, use Y then B button combo as entering shack"
-      ],
+      "text": "2 Moonshine of any type sold to a buyer",
+      "description": null,
+      "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "moonshiner",
       "difficulty": "med"
+    },
+    {
+      "text": "Completed special moonshine recipe",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "moonshiner",
+      "difficulty": "hard"
     },
     {
       "text": "4827 Distance Moonshine Wagon traveled on mission",
@@ -412,16 +423,7 @@
       "difficulty": "hard"
     },
     {
-      "text": "2 Moonshine Story Mission completed",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "moonshiner",
-      "difficulty": "hard"
-    },
-    {
-      "text": "Moonshine sold with at least 18 bottles intact",
+      "text": "2 Played with a band for 2 mins",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -457,7 +459,7 @@
       "difficulty": "easy"
     },
     {
-      "text": "Don't kill an animal for 18 game hours",
+      "text": "1 Blending Tonics crafted or used",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -466,7 +468,7 @@
       "difficulty": "med"
     },
     {
-      "text": "1 Legendary Animals found using pheromones",
+      "text": "1 Hardy Tonics used when too hot or cold",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -493,7 +495,7 @@
       "difficulty": "hard"
     },
     {
-      "text": "2 Legendary Animals found using pheromones",
+      "text": "Don't kill an animal for 24 game hours",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -502,7 +504,7 @@
       "difficulty": "hard"
     },
     {
-      "text": "2 Sedated animals revived",
+      "text": "2 Legendary Animals found using pheromones",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
