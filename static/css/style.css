@@ -441,6 +441,7 @@ body {
 }
 
 .role-challenge-label {
+  position: relative;
   display: flex;
   align-items: baseline;
   gap: 0.5em;
@@ -716,4 +717,50 @@ body {
 
 #gold-log-heading:hover {
   color: #888888 !important;
+}
+
+/* === Effort Indicator Bars === */
+.effort-bar {
+  display: inline-block;
+  width: 4px;
+  height: 10px;
+  border-radius: 1px;
+  flex-shrink: 0;
+  transition: opacity 0.2s ease;
+}
+
+.role-challenge .effort-bar {
+  position: relative;
+  top: -2px;
+  margin-left: -8px;
+  margin-right: calc(-0.5em + 4px);
+}
+
+.challenge .effort-bar {
+  margin-left: -8px;
+  margin-right: -4px;
+  margin-top: 8px;
+}
+
+.effort-low {
+  background-color: #2ecc40;
+}
+
+.effort-moderate {
+  background-color: #f0b400;
+}
+
+.effort-high {
+  background-color: #e02424;
+}
+
+.effort-unrated {
+  background-color: #555555;
+}
+
+/* Dim bar when completed or when 9/9 role cap is reached */
+.challenge.completed .effort-bar,
+.role-challenge.completed .effort-bar,
+.all-roles-completed .role-challenge:not(.completed) .effort-bar {
+  opacity: 0.35;
 }

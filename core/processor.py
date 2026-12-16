@@ -17,6 +17,14 @@ ROLE_NAMES = {
     "naturalist": "Naturalist",
 }
 
+VALID_EFFORTS = {"low", "moderate", "high", "unrated"}
+EFFORT_LABELS = {
+    "low": "Effort: Low (Quick / straightforward)",
+    "moderate": "Effort: Moderate (Takes some time or prep)",
+    "high": "Effort: High (Posse, RNG, or long timer)",
+    "unrated": "Effort: Unrated",
+}
+
 NO_DATA_HTML = """
 <div class="challenge">
   <label>
@@ -113,18 +121,28 @@ def render_challenge_block(block: list[dict], prefix="challenge", role_name="", 
         label_class = 'role-challenge-label' if prefix == 'role-challenge' else ''
         label_open = f'<label class="{label_class}">' if label_class else '<label>'
         difficulty = c.get("difficulty", "easy")
+        effort = c.get("effort", "unrated")
+        effort_title = EFFORT_LABELS.get(effort, EFFORT_LABELS["unrated"])
         desc_id = f"desc_{safe_id}"
+
+        # Change to True for both if you want grey fallback bars on General challenges right away
+        show_effort_bar = (prefix == "role-challenge")
+        effort_bar_html = (
+            f'<span class="effort-bar effort-{effort}" title="{effort_title}" aria-label="{effort_title}"></span>\n              '
+            if show_effort_bar else ""
+        )
 
         label_style = ' style="flex-grow: 1; margin-right: 15px;"'
         label_open_mod = label_open.replace('>', f'{label_style}>')
 
         html += f"""
-        <div class="{prefix}" data-difficulty="{difficulty}">
+        <div class="{prefix}" data-difficulty="{difficulty}" data-effort="{effort}">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; width: 100%; position: relative;">
             {label_open_mod}
-              <input type="checkbox" class="challenge-checkbox" id="{safe_id}" />
+              {effort_bar_html}<input type="checkbox" class="challenge-checkbox" id="{safe_id}" />
               <span class="{prefix}-text">{c["text"]}</span>
             </label>"""
+        
 
         all_descs = c.get("all_descriptions", [])
         desc_loop = c.get("desc_loop", "yes")
@@ -201,6 +219,7 @@ def process_challenges(index_data: dict, start_timestamp: int) -> tuple[str, str
 
     category_order = ["general", "bounty_hunter", "trader", "collector", "moonshiner", "naturalist"]
     difficulty_order = [None, "easy", "med", "hard"]
+    
 
     output_json = []
     grouped_json = defaultdict(lambda: defaultdict(list))
@@ -225,6 +244,9 @@ def process_challenges(index_data: dict, start_timestamp: int) -> tuple[str, str
 
                 chosen_desc, all_descs, start_idx = get_printable_description(item, start_timestamp)
 
+                raw_effort = str(item.get("effort") or "unrated").strip().lower()
+                effort = raw_effort if raw_effort in VALID_EFFORTS else "unrated"
+
                 output_json.append({
                     "text": f"{goal_display}{item['name'] or item['title']}",
                     "description": chosen_desc,
@@ -233,6 +255,7 @@ def process_challenges(index_data: dict, start_timestamp: int) -> tuple[str, str
                     "desc_loop": str(item.get("desc_loop", "yes")).lower(),
                     "category": category,
                     "difficulty": difficulty,
+                    "effort": effort,
                 })
 
     # Save intermediate debug JSON matching original behavior
