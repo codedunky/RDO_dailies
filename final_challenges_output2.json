@@ -1,44 +1,7 @@
 {
   "final_name": [
     {
-      "text": "5 Animals killed with a knife",
-      "description": "Lasso animals and then use the knife to kill them.\nOr you can go straight to the sheep pens at Emerald Station under cover of darkness and get stabbing. [#1]",
-      "all_descriptions": [
-        "Lasso animals and then use the knife to kill them.\nOr you can go straight to the sheep pens at Emerald Station under cover of darkness and get stabbing. [#1]",
-        "Rathskeller Fork, north of Tumbleweed has chickens which can be stabbed easily. [#2]"
-      ],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null,
-      "effort": "unrated"
-    },
-    {
-      "text": "1 Collared Peccaries skinned",
-      "description": "These can often be found just north of Ridgewood Farm, north east of Tumbleweed.\nThe hills and valleys around Fort Mercer are a good spot too.",
-      "all_descriptions": [
-        "These can often be found just north of Ridgewood Farm, north east of Tumbleweed.\nThe hills and valleys around Fort Mercer are a good spot too."
-      ],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null,
-      "effort": "unrated"
-    },
-    {
-      "text": "1 Cooked Seasoned Exotic Bird",
-      "description": "Pelicans are the best source of Exotic Bird Meat. A good spot is just east of Quaker's Cove.\nAs you come down the road into the cove, to the left is a beach area where they often sit.",
-      "all_descriptions": [
-        "Pelicans are the best source of Exotic Bird Meat. A good spot is just east of Quaker's Cove.\nAs you come down the road into the cove, to the left is a beach area where they often sit."
-      ],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null,
-      "effort": "unrated"
-    },
-    {
-      "text": "Jumped from a horse to another horse",
+      "text": "500 Distance traveled leading own horse",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -48,20 +11,11 @@
       "effort": "unrated"
     },
     {
-      "text": "1 Player kills from the hip in Showdowns",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "general",
-      "difficulty": null,
-      "effort": "unrated"
-    },
-    {
-      "text": "1 Treasure Maps or treasures found",
-      "description": "Much easier to use an existing treasure map to find some treasure, than it is to search bodies or find one pinned to a tree. Get one every time you gain 5 levels.",
+      "text": "3 Non-player enemies killed with a Maxim Gun",
+      "description": "The moonshiner story mission 'The Certainty Of Death and Taxes' has one after the flames.\nThe Land of Opportunities mission 'Kerosene, Tar, and Greed' has 2 Maxim Guns on the train,\nor 'Kill Them, Each and Every One' at Fort Mercer. Or gang hideouts. [#1]",
       "all_descriptions": [
-        "Much easier to use an existing treasure map to find some treasure, than it is to search bodies or find one pinned to a tree. Get one every time you gain 5 levels."
+        "The moonshiner story mission 'The Certainty Of Death and Taxes' has one after the flames.\nThe Land of Opportunities mission 'Kerosene, Tar, and Greed' has 2 Maxim Guns on the train,\nor 'Kill Them, Each and Every One' at Fort Mercer. Or gang hideouts. [#1]",
+        "Hanging Dog Ranch in Big Valley will sometimes have a moonshiner sabotage mission to do, and you can sneak in the back of the barn via the roof, and get to the Maxim gun fairly easily. [#2]"
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -70,9 +24,24 @@
       "effort": "unrated"
     },
     {
-      "text": "Visited Bolger Glade",
-      "description": null,
-      "all_descriptions": [],
+      "text": "1 Panthers killed",
+      "description": "Just south of Lagras, the Legendary Ghost Panther can often be found, along with 2 companion pathers, giving plenty of opportunity to get this challenge. Solo lobbies work best of course, and often at night. [#2]",
+      "all_descriptions": [
+        "Near Braithwaite Manor, in the woods to the south by Black Belle's hideout is a good place.\nYou have to hunt at night though [#1]",
+        "Just south of Lagras, the Legendary Ghost Panther can often be found, along with 2 companion pathers, giving plenty of opportunity to get this challenge. Solo lobbies work best of course, and often at night. [#2]"
+      ],
+      "desc_index": 1,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null,
+      "effort": "unrated"
+    },
+    {
+      "text": "Placed top 3 in a Showdown",
+      "description": "This should read 'Placed top 3 or on a winning team in a Showdown' so you can try Takeovers and get on the winning team, or an Elimination Showdown and hide for as long as possible.",
+      "all_descriptions": [
+        "This should read 'Placed top 3 or on a winning team in a Showdown' so you can try Takeovers and get on the winning team, or an Elimination Showdown and hide for as long as possible."
+      ],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "general",
@@ -80,10 +49,61 @@
       "effort": "unrated"
     },
     {
-      "text": "1 Bounties brought in from New Austin posters",
-      "description": "Armadillo, Tumbleweed and Benedict Point",
+      "text": "1 Player kills from the hip in Free Roam Events",
+      "description": "As this is essentially free aim, try a shotgun without aiming first, just use the fire button.\nCold Dead Hands and King Of The Castle are good bets for completion. [#2]",
       "all_descriptions": [
-        "Armadillo, Tumbleweed and Benedict Point"
+        "Revolvers fired without aiming first seem a good way, you can fire repeatedly very quickly.\nCold Dead Hands and King Of The Castle are the best bet for completion. [#1]",
+        "As this is essentially free aim, try a shotgun without aiming first, just use the fire button.\nCold Dead Hands and King Of The Castle are good bets for completion. [#2]"
+      ],
+      "desc_index": 1,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null,
+      "effort": "unrated"
+    },
+    {
+      "text": "5 Whole animal carcasses sold",
+      "description": "Sell at any butchers, ones at Blackwater and Rhodes are very close to the fast travel posts. Birds and small animals from your satchel are suitable, fish are not though.",
+      "all_descriptions": [
+        "Sell at any butchers, ones at Blackwater and Rhodes are very close to the fast travel posts. Birds and small animals from your satchel are suitable, fish are not though."
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null,
+      "effort": "unrated"
+    },
+    {
+      "text": "2 Whooping Cranes plucked",
+      "description": "From Blackwater, go south to Quaker's Cove, and as you come down the approach road, to the left\nis a small beach, often with Whooping Cranes at the waters edge. Change lobbies to get respawns.\nAlso Copperhead Landing at the east edge of Bluewater Marsh is a good area.",
+      "all_descriptions": [
+        "From Blackwater, go south to Quaker's Cove, and as you come down the approach road, to the left\nis a small beach, often with Whooping Cranes at the waters edge. Change lobbies to get respawns.\nAlso Copperhead Landing at the east edge of Bluewater Marsh is a good area."
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "general",
+      "difficulty": null,
+      "effort": "unrated"
+    },
+    {
+      "text": "Bounty completed without killing an enemy or bounty target",
+      "description": "Etta Doyle bounty can work but isn't reliable [#2]",
+      "all_descriptions": [
+        "Risky, usually bugged and won't register [#1]",
+        "Etta Doyle bounty can work but isn't reliable [#2]",
+        "Bard's Crossing train track bounty might work [#3]"
+      ],
+      "desc_index": 1,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "easy",
+      "effort": "high"
+    },
+    {
+      "text": "1 Eagle Eye used to track a bounty target",
+      "description": "Can shoot with tracking arrow and then track them",
+      "all_descriptions": [
+        "Can shoot with tracking arrow and then track them"
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -92,71 +112,73 @@
       "effort": "moderate"
     },
     {
-      "text": "1 Bounty targets hogtied with a Reinforced Lasso",
+      "text": "1 More than one bounty target brought in at once",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
       "difficulty": "easy",
+      "effort": "high"
+    },
+    {
+      "text": "2 Bounties brought in from New Hanover posters",
+      "description": "Valentine, Emerald Station, Van Horn and Annesburg",
+      "all_descriptions": [
+        "Valentine, Emerald Station, Van Horn and Annesburg"
+      ],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "med",
       "effort": "moderate"
     },
     {
-      "text": "1 Bounty targets lassoed from horseback",
-      "description": "Lasso, release, lasso, release, lasso the same target [#3]",
+      "text": "2 Bounty targets looted",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "med",
+      "effort": "moderate"
+    },
+    {
+      "text": "2 Living bounty targets in a photograph",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "med",
+      "effort": "moderate"
+    },
+    {
+      "text": "Bounty hunt completed with 5 min or more left",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "bounty_hunter",
+      "difficulty": "hard",
+      "effort": "moderate"
+    },
+    {
+      "text": "3 Bounty targets lassoed from horseback",
+      "description": "Lasso the same target three times [#1]",
       "all_descriptions": [
         "Lasso the same target three times [#1]",
         "You can lasso the same target over and over [#2]",
         "Lasso, release, lasso, release, lasso the same target [#3]"
       ],
-      "desc_index": 2,
+      "desc_index": 0,
       "desc_loop": "yes",
       "category": "bounty_hunter",
-      "difficulty": "easy",
+      "difficulty": "hard",
       "effort": "low"
     },
     {
-      "text": "2 Bounty targets hogtied with a Reinforced Lasso",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "med",
-      "effort": "moderate"
-    },
-    {
-      "text": "1 Bounty targets taken down with Bolas",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "med",
-      "effort": "moderate"
-    },
-    {
-      "text": "Medium ($$) bounty mission completed",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "med",
-      "effort": "moderate"
-    },
-    {
-      "text": "2 Bounty completed with at least one other Posse Member",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "hard",
-      "effort": "high"
-    },
-    {
-      "text": "1 Hard ($$$) or Legendary Bounty mission completed",
+      "text": "3 Bounty targets looted",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -166,19 +188,25 @@
       "effort": "moderate"
     },
     {
-      "text": "1 Player bounties collected",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
+      "text": "5280 Distance Delivery Wagon traveled on mission",
+      "description": "Check challenge total is updating as you set off [#2]",
+      "all_descriptions": [
+        "Use a Change Appearance solo lobby so it registers [#1]",
+        "Check challenge total is updating as you set off [#2]",
+        "Solo lobbies more reliable, check counter at start [#3]"
+      ],
+      "desc_index": 1,
       "desc_loop": "yes",
-      "category": "bounty_hunter",
-      "difficulty": "hard",
-      "effort": "high"
+      "category": "trader",
+      "difficulty": "easy",
+      "effort": "moderate"
     },
     {
-      "text": "5 Carcasses donated within 10 minutes",
-      "description": null,
-      "all_descriptions": [],
+      "text": "3 Medium animal carcasses donated to Cripps",
+      "description": "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans",
+      "all_descriptions": [
+        "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans"
+      ],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
@@ -198,17 +226,7 @@
       "effort": "moderate"
     },
     {
-      "text": "1 Resupply completed with 3 mins left",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "trader",
-      "difficulty": "easy",
-      "effort": "moderate"
-    },
-    {
-      "text": "2 Goods sold to local buyer",
+      "text": "2 Goods sold to distant buyer",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -218,10 +236,10 @@
       "effort": "moderate"
     },
     {
-      "text": "5 Medium animal carcasses donated to Cripps",
-      "description": "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans",
+      "text": "4 Large animal carcasses donated to Cripps",
+      "description": "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf",
       "all_descriptions": [
-        "Emerald Ranch, for sheep, turkeys, & foxes.\nRacoons, Geese, Cranes, Herons, & Pelicans"
+        "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf"
       ],
       "desc_index": 0,
       "desc_loop": "yes",
@@ -230,22 +248,23 @@
       "effort": "moderate"
     },
     {
-      "text": "2 Resupply missions completed",
-      "description": "Buggy, often won't register in public lobbies [#1]",
+      "text": "4 Perfect carcasses donated to Cripps",
+      "description": "Perfect pelts don't count. Try Emerald Ranch sheep.",
       "all_descriptions": [
-        "Buggy, often won't register in public lobbies [#1]",
-        "Best to be in a solo lobby so it registers [#2]"
+        "Perfect pelts don't count. Try Emerald Ranch sheep."
       ],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
       "difficulty": "med",
-      "effort": "high"
+      "effort": "moderate"
     },
     {
-      "text": "20 Carcasses donated within 10 minutes",
-      "description": null,
-      "all_descriptions": [],
+      "text": "6 Large animal carcasses donated to Cripps",
+      "description": "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf",
+      "all_descriptions": [
+        "Deer, Pronghorn, Bighorn Ram, Panther, Cougar, Wolf"
+      ],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
@@ -263,16 +282,34 @@
       "effort": "moderate"
     },
     {
-      "text": "6 Perfect carcasses donated to Cripps",
-      "description": "Perfect pelts don't count. Try Emerald Ranch sheep.",
-      "all_descriptions": [
-        "Perfect pelts don't count. Try Emerald Ranch sheep."
-      ],
+      "text": "1 Resupply completed with 5 mins left",
+      "description": null,
+      "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "trader",
       "difficulty": "hard",
       "effort": "moderate"
+    },
+    {
+      "text": "1 Antique Alcohol Bottles found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "easy",
+      "effort": "moderate"
+    },
+    {
+      "text": "1 Antique Alcohol drunk",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "easy",
+      "effort": "low"
     },
     {
       "text": "1 Collectibles sold to Madam Nazar",
@@ -285,47 +322,7 @@
       "effort": "low"
     },
     {
-      "text": "1 Family Heirlooms found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "easy",
-      "effort": "moderate"
-    },
-    {
-      "text": "1 Lost Jewelry found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "easy",
-      "effort": "moderate"
-    },
-    {
-      "text": "2 American Wild Flowers found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "med",
-      "effort": "moderate"
-    },
-    {
-      "text": "2 Coins found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "med",
-      "effort": "moderate"
-    },
-    {
-      "text": "2 Collectibles found with a Shovel",
+      "text": "1 Antique Alcohol drunk",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -335,7 +332,27 @@
       "effort": "low"
     },
     {
-      "text": "3 Antique Alcohol Bottles found",
+      "text": "2 Arrowheads found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "med",
+      "effort": "moderate"
+    },
+    {
+      "text": "2 Family Heirlooms found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "med",
+      "effort": "moderate"
+    },
+    {
+      "text": "3 American Wild Flowers found",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -345,27 +362,47 @@
       "effort": "moderate"
     },
     {
-      "text": "3 Collectibles found with a Shovel",
+      "text": "3 Coins found",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "collector",
       "difficulty": "hard",
+      "effort": "moderate"
+    },
+    {
+      "text": "3 Fossils found",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "collector",
+      "difficulty": "hard",
+      "effort": "moderate"
+    },
+    {
+      "text": "$50.00 Money made from moonshine sold",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "moonshiner",
+      "difficulty": "easy",
+      "effort": "moderate"
+    },
+    {
+      "text": "Moonshine Bar - Changed d\u00e9cor",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "moonshiner",
+      "difficulty": "easy",
       "effort": "low"
     },
     {
-      "text": "3 Lost Jewelry found",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "collector",
-      "difficulty": "hard",
-      "effort": "moderate"
-    },
-    {
-      "text": "1 Moonshine Story Mission completed",
+      "text": "Moonshine of any type sold to a buyer",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -375,27 +412,17 @@
       "effort": "high"
     },
     {
-      "text": "1 Moonshine served to other players at a bar",
+      "text": "Drank own average or higher strength moonshine",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "moonshiner",
-      "difficulty": "easy",
-      "effort": "high"
+      "difficulty": "med",
+      "effort": "low"
     },
     {
-      "text": "Moonshine sold with 3 mins left",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "moonshiner",
-      "difficulty": "easy",
-      "effort": "moderate"
-    },
-    {
-      "text": "Completed improved or better moonshine recipe",
+      "text": "Moonshine sold with at least 15 bottles intact",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -405,49 +432,37 @@
       "effort": "moderate"
     },
     {
-      "text": "3218 Distance Moonshine Wagon traveled on mission",
+      "text": "Played with a band for 1 min",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "moonshiner",
       "difficulty": "med",
-      "effort": "high"
+      "effort": "low"
     },
     {
-      "text": "$100.00 Money made from moonshine sold",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "moonshiner",
-      "difficulty": "med",
-      "effort": "moderate"
-    },
-    {
-      "text": "Drank own strong moonshine",
+      "text": "$200.00 Money made from moonshine sold",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "moonshiner",
       "difficulty": "hard",
-      "effort": "low"
+      "effort": "moderate"
     },
     {
-      "text": "2 Moonshine Bar - Drunken player interaction",
-      "description": "If solo, use Y then B button combo as entering shack",
-      "all_descriptions": [
-        "If solo, use Y then B button combo as entering shack"
-      ],
+      "text": "3 Moonshine Bootlegger Missions completed",
+      "description": null,
+      "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "moonshiner",
       "difficulty": "hard",
-      "effort": "low"
+      "effort": "high"
     },
     {
-      "text": "2 Moonshine Story Mission completed",
+      "text": "4 Moonshine served to other players at a bar",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -487,17 +502,17 @@
       "effort": "moderate"
     },
     {
-      "text": "Don't kill an animal for 18 game hours",
+      "text": "5 Crafted or cooked at Wilderness Camp",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
       "desc_loop": "yes",
       "category": "naturalist",
       "difficulty": "med",
-      "effort": "moderate"
+      "effort": "low"
     },
     {
-      "text": "1 Legendary Animals photographed",
+      "text": "1 Hardy Tonics used when too hot or cold",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -517,17 +532,7 @@
       "effort": "low"
     },
     {
-      "text": "7 Crafted or cooked at Wilderness Camp",
-      "description": null,
-      "all_descriptions": [],
-      "desc_index": 0,
-      "desc_loop": "yes",
-      "category": "naturalist",
-      "difficulty": "hard",
-      "effort": "low"
-    },
-    {
-      "text": "2 Legendary Animals found using pheromones",
+      "text": "Don't kill an animal for 24 game hours",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -537,7 +542,7 @@
       "effort": "high"
     },
     {
-      "text": "1 Legendary Animals photographed",
+      "text": "2 Hardy Tonics used when too hot or cold",
       "description": null,
       "all_descriptions": [],
       "desc_index": 0,
@@ -545,6 +550,16 @@
       "category": "naturalist",
       "difficulty": "hard",
       "effort": "moderate"
+    },
+    {
+      "text": "2 Sedated animals revived",
+      "description": null,
+      "all_descriptions": [],
+      "desc_index": 0,
+      "desc_loop": "yes",
+      "category": "naturalist",
+      "difficulty": "hard",
+      "effort": "low"
     }
   ]
 }
